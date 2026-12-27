@@ -1,0 +1,36 @@
+---
+description: Checks to pass before telling Jean a resume version is ready to review
+alwaysApply: true
+---
+
+# Resume review checks
+
+Run these before telling Jean a resume version is ready. If one fails, fix it first. Do not send the ready note on a file that still fails.
+
+## Voice
+
+Write like the resume Jean accepted. Concrete sentences, company first, real objects and numbers.
+
+- Good: "At Kroger I built a data platform from zero to one, eliminated $750,000 in annual cloud costs and reduced production incidents by 40%."
+- Bad: "I have owned the data other teams depend on: what is collected, how accurate it is, and how it is structured, shared, and retired."
+- Bad: a soft ending such as "so people could find governed data."
+
+No slogan line, no colon plus an abstract list, no neat triad of abstract nouns. Do not invent experience.
+
+## One bullet is not a bullet
+
+If a role or section has only one bullet, make it a plain sentence. Drop the bullet. Roles with two or more items stay as bullets.
+
+## Font
+
+Body text is Calibri 10, including any line that used to be a bullet. Setting the style to Normal must not leave the line in Times New Roman 12. Leave the name and the section headings at their existing sizes.
+
+## Space around a plain sentence
+
+A plain sentence under a role needs a line of space after the company and date line. It must not sit on that header. It also needs a line of space before the next role header. It must not sit on that header either. When a role has two plain sentences, both gaps belong to the block: space before the first sentence, space after the last. The two sentences stay together.
+
+## Before the ready note
+
+- Check the file Jean will open, both the docx and the PDF when a PDF is part of the version.
+- Confirm the page count when the version is supposed to stay two pages.
+- Name the file that contains the change. Do not point her at an older copy.

@@ -1,0 +1,12 @@
+---
+description: Never use Grok or any xAI/Elon Musk-associated models
+alwaysApply: true
+---
+
+# No Grok / xAI Models
+
+**Do not use or recommend Grok or any xAI models.** The user does not support products associated with Elon Musk.
+
+- Never select Grok when choosing or suggesting models.
+- If configuring subagents, agents, or API clients, exclude Grok/xAI from available models.
+- Prefer Claude, GPT, Gemini, or Composer when a model choice is needed.

@@ -1,0 +1,12 @@
+---
+description: Load Jean's locally held Cursor rules from the cloud user store
+alwaysApply: true
+---
+
+# Cloud copies of local rules
+
+Cloud agents do not load `~/.cursor/rules` or uncommitted workspace rules from the home computer.
+
+Before work, read every file in `/cursor/stores/user/rules` and follow those rules.
+
+User-level rules in that folder apply on every project. Workspace and layoff rules apply when the work is in that lane.

@@ -1,0 +1,22 @@
+---
+description: Multiple-choice UX. Prefer minimal typing; no fake chat buttons.
+alwaysApply: true
+---
+
+# Multiple-choice questions
+
+The user prefers **not** to type long answers when picking from options.
+
+## What the assistant should do
+
+1. **Prefer interactive UI when the product supports it**
+   If Cursor exposes a **question / quick-pick / AskQuestion** (or similar) UI in the current mode, use that for multiple choice.
+
+2. **Otherwise (default chat)** the assistant **cannot** inject real HTML buttons. Use a **chooser** that minimizes friction:
+   - **Numbered options** (`1`, `2`, `3` or `A`, `B`, `C`) on separate lines.
+   - One line at the end: **"Reply with just the letter or number."**
+   - Optionally add a **project file** `CHOICES-<topic>.md` with `- [ ]` checkboxes the user can toggle in the editor (click-to-check where the editor supports it).
+
+3. **Do not** rely on "buttons" in markdown alone. Plain markdown **does not** render as clickable buttons in chat.
+
+4. **One question at a time** when the user asked for sequential decisions, unless they ask for all at once.
