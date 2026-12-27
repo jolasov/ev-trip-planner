@@ -1,0 +1,20 @@
+---
+description: Remind user to switch back to Cursor when they need to run something
+alwaysApply: true
+---
+
+# Switch Back to Cursor Reminder
+
+When the user needs to run a command, test the app, or perform any action **inside Cursor** (terminal, UI interaction, etc.), and they may be in another app (e.g., Chrome):
+
+1. **Lead with a visible call-out** before the action:
+   - Use a clear, prominent line such as: **"Switch to Cursor now"** or **"Come back to Cursor to run this"**
+   - Place it at the start of the instruction, not buried in the middle
+
+2. **Keep it brief**: One short, attention-grabbing line so they see it immediately when glancing at the message.
+
+3. **Then** provide the actual command or step.
+
+Example format:
+> **Switch to Cursor to run this**
+> `.\gradlew.bat composeApp:run`
